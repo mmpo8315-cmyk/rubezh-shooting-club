@@ -1,185 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Тир Rubezh — Добро пожаловать</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            color: #333;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #2c3e50;
-            color: #fff;
-            padding: 2rem 1rem;
-            text-align: center;
-        }
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-        main {
-            max-width: 900px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        section {
-            margin-bottom: 3rem;
-        }
-        h2 {
-            border-bottom: 2px solid #2c3e50;
-            padding-bottom: 0.5rem;
-            color: #2c3e50;
-        }
-        .pricing-table {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1rem;
-        }
-        .card {
-            border: 1px solid #ddd;
-            padding: 1.5rem;
-            border-radius: 8px;
-            background: #f9f9f9;
-        }
-        .price {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #2c3e50;
-            margin: 1rem 0;
-        }
-        .schedule {
-            list-style: none;
-            padding: 0;
-        }
-        .schedule li {
-            margin-bottom: 0.5rem;
-        }
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            max-width: 400px;
-        }
-        input, textarea {
-            padding: 0.75rem;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-        button {
-            padding: 0.75rem;
-            background-color: #2c3e50;
-            color: #fff;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #34495e;
-        }
-        .payment-methods {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-        .payment-item {
-            background: #f0f0f0;
-            padding: 1rem;
-            border-radius: 6px;
-            text-align: center;
-            flex: 1 1 200px;
-        }
-        footer {
-            background-color: #2c3e50;
-            color: #fff;
-            text-align: center;
-            padding: 1rem;
-            margin-top: 3rem;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сова — уютные кинозалы для свиданий, вечеринок и дней рождения.">
+  <title>Сова — кинотеатр для своих</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Добро пожаловать в тир Rubezh!</h1>
-    </header>
-    <main>
-        <!-- Блок с ценами -->
-        <section id="pricing">
-            <h2>Наши тарифы</h2>
-            <div class="pricing-table">
-                <div class="card">
-                    <h3>Час стрельбы (аренда дорожки)</h3>
-                    <p>Включает использование стрелкового места и мишенной установки.</p>
-                    <div class="price">3 500 ₽ / час</div>
-                </div>
-                <div class="card">
-                    <h3>Аренда оружия (на 1 час)</h3>
-                    <p>Выбор из доступного арсенала тира (по согласованию с инструктором).</p>
-                    <div class="price">от 2 500 ₽ / час</div>
-                </div>
-                <div class="card">
-                    <h3>Тренировка с инструктором</h3>
-                    <p>Индивидуальная работа над техникой и безопасностью.</p>
-                    <div class="price">3 000 ₽ / час</div>
-                </div>
-            </div>
-        </section
-        <!-- Расписание работы -->
-        <section id="schedule">
-            <h2>Расписание работы</h2>
-            <ul class="schedule">
-                <li><strong>Пн–Пт:</strong> 10:00–22:00</li>
-                <li><strong>Сб–Вс:</strong> 10:00–20:00</li>
-                <li><strong>Перерыв:</strong> 14:00–15:00 (ежедневно)</li>
-            </ul>
-        </section>
-        <!-- Форма заявки -->
-        <section id="booking">
-            <h2>Записаться на тренировку</h2>
-            <p>Заполните форму — наш менеджер свяжется с вами для подтверждения и отправки платёжной ссылки.</p>
-            <form action="https://formspree.io/f/mgakkwrb" method="POST">
-                <label for="name">Ваше имя:</label>
-                <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
-                <label for="phone">Телефон:</label>
-                <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required>
-                <label for="message">Комментарий (желаемое время, тип услуги):</label>
-        <textarea id="message" name="message" rows="4" placeholder="Например: 2 часа, аренда пистолета, тренировка с инструктором"></textarea>
-         <button type="submit">Отправить заявку</button>
-         </form>       
-      <p style="margin-top: 1rem; text-align: center; font-size: 0.9rem; color: #555;">
-  Менеджер пришлёт ссылку для оплаты и подберёт удобное время тренировки.
-</p>
-<a href="https://t.me/Tirvlg" target="_blank" style="display: inline-block; margin-top: 8px; padding: 14px 28px; background-color: #2481cc; color: white; text-decoration: none; border-radius: 6px; font-weight: bold;">
-  Оплатить и записаться в Telegram
-</a>
-    </section>
-    <!-- Способы оплаты -->
-    <section id="payment">
-      <h2>Способы оплаты</h2>
-      <div class="payment-methods">
-        <div class="payment-item">
-          <strong>Банковская карта</strong><br>
-          Visa, Mastercard, МИР
-        </div>
-        <div class="payment-item">
-          <strong>СБП</strong><br>
-          Оплата по QR-коду или ссылке
-        </div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Сова — на главную">Сова<span>•</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#features">Возможности</a><a href="#rooms">Наши залы</a>
+      <a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+      <a class="nav-book" href="#rooms">Забронировать</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">КИНО • ВЕЧЕРИНКИ • ВПЕЧАТЛЕНИЯ</p>
+        <h1>Сова</h1>
+        <p class="hero-subtitle">Лучший кинотеатр для свиданий, вечеринок и дней рождений. Комфорт и уютная атмосфера</p>
+        <a class="button" href="#rooms">Забронировать</a>
       </div>
-      <p>Оплата производится онлайн по ссылке, которую пришлёт менеджер после подтверждения заявки.</p>
-      <p style="margin-top: 1rem; text-align: center;">
-        <a href="https://t.me/Tirruvlg" target="_blank" style="color: #2c3e50; font-weight: bold;">→ Перейти к оплате (после согласования)</a>
-      </p>
+      <a class="scroll-hint" href="#features">Листай вниз <span>↓</span></a>
     </section>
-</main>
-<footer>
-  <p>&copy; 2026 Тир Rubezh. Все права защищены.</p>
-  <p>Адрес: г. Волгоград, центральный район, ул. Пушкина 14</p>
-</footer>
+    <section class="intro section" id="features">
+      <p class="eyebrow">ТВОЙ ВЕЧЕР — ТВОИ ПРАВИЛА</p>
+      <h2>Больше, чем просто кино</h2>
+      <p class="section-lead">Собирай близких, выбирай настроение и наслаждайся временем вместе. У нас есть всё для особенного вечера.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="emoji">🎤</div><h3>Развлекайся!</h3><p>Устрой караоке-баттл, своё stand-up шоу или просто смотри кино, спортивные трансляции и концерты любимых исполнителей на большом экране.</p></article>
+        <article class="feature"><div class="emoji">🎉</div><h3>Празднуй!</h3><p>Отметь важное событие в Party Time. Выбирай формат: вечеринка с караоке, посиделки с друзьями, фуршет и танцы.</p></article>
+        <article class="feature"><div class="emoji">🎮</div><h3>Играй!</h3><p>Настольные игры, приставки и любимые игровые вечера — скучно точно не будет.</p></article>
+      </div>
+    </section>
+    <section class="why section">
+      <p class="eyebrow">МАЛЕНЬКИЕ ДЕТАЛИ — БОЛЬШИЕ ЭМОЦИИ</p>
+      <h2>Почему именно мы?</h2>
+      <div class="why-grid">
+        <article><span>🍴</span><h3>Можно с собой</h3><p>Приносите еду и напитки с собой. Бокалы и другую посуду мы предоставим.</p></article>
+        <article><span>🛋️</span><h3>Уютные комнаты</h3><p>Комнаты с авторским дизайном, которые трансформируются под нужный вам формат мероприятий.</p></article>
+        <article><span>🎬</span><h3>Большой экран</h3><p>Выбирайте фильм, включайте любимые концерты или устраивайте домашний киносеанс.</p></article>
+        <article><span>🎤</span><h3>Караоке</h3><p>Тысячи песен российской и мировой эстрады для яркого вечера.</p></article>
+        <article><span>🎮</span><h3>Приставки и игры</h3><p>PS4, Xbox и большой выбор настольных игр для компании.</p></article>
+        <article><span>☕</span><h3>Чай и сладости</h3><p>Чай, кофе, десерты и закуски — чтобы вечер стал ещё приятнее.</p></article>
+      </div>
+    </section>
+    <section class="rooms section" id="rooms">
+      <p class="eyebrow">ВЫБЕРИ СВОЙ ФОРМАТ</p>
+      <h2>Наши залы</h2>
+      <div class="room-grid">
+        <article class="room-card">
+          <img src="assets/room-standard.jpg" alt="Уютный зал с большим экраном и праздничным столом">
+          <div class="room-body"><span class="tag">2 часа</span><h3>Стандартный сеанс</h3><p class="duration">Продолжительность сеанса: 2 часа</p>
+            <ul><li>Любой фильм из большой библиотеки</li><li>Сет-суши на выбор</li><li>Коктейль на выбор</li></ul>
+            <button class="button book-trigger" data-package="Стандартный сеанс">Забронировать</button>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="assets/room-date.jpg" alt="Романтичный кинозал для свидания">
+          <div class="room-body"><span class="tag">6 часов</span><h3>VIP-свидание «На звёздах»</h3><p class="duration">Продолжительность свидания: 6 часов</p>
+            <ul><li>Романтическое украшение зала лепестками роз, свечами и шарами</li><li>Сердце из свечей и лепестков роз</li><li>Ужин на двоих на выбор</li><li>Праздничная сервировка стола</li><li>Саксофонист или скрипач</li><li>Романтическая фотосессия</li><li>Десерт и горячие напитки</li></ul>
+            <button class="button book-trigger" data-package="VIP-свидание «На звёздах»">Забронировать</button>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="assets/room-vip.jpg" alt="VIP-зал с диванами и проектором">
+          <div class="room-body"><span class="tag">4 часа</span><h3>VIP сеанс</h3><p class="duration">Продолжительность сеанса: 4 часа</p>
+            <ul><li>Романтическое украшение зала по желанию</li><li>Ужин на двоих на выбор</li><li>Шоколадное фондю и мороженое</li><li>Вино или шампанское на выбор</li><li>Приставка PlayStation 4</li></ul>
+            <button class="button book-trigger" data-package="VIP сеанс">Забронировать</button>
+          </div>
+        </article>
+      </div>
+      <p class="small-note">Состав пакетов и доступность уточняйте при бронировании.</p>
+    </section>
+    <section class="faq section" id="faq">
+      <p class="eyebrow">МЫ УЖЕ ВСЁ ПРЕДУСМОТРЕЛИ</p><h2>Ответы на ваши вопросы</h2>
+      <div class="faq-list">
+        <details><summary>Можно ли оформить возврат средств?</summary><p>Условия возврата зависят от выбранного тарифа и времени до бронирования. Уточните их у администратора перед оплатой.</p></details>
+        <details><summary>Я оплатил, что дальше?</summary><p>Свяжитесь с нами и сообщите имя, дату и время бронирования. Администратор подтвердит детали визита.</p></details>
+        <details><summary>Можно ли приносить еду и напитки?</summary><p>Да, согласно информации на сайте, еду и напитки можно приносить с собой. Посуду предоставим.</p></details>
+      </div>
+    </section>
+    <section class="reviews section">
+      <p class="eyebrow">ТЁПЛЫЕ СЛОВА ГОСТЕЙ</p><h2>Отзывы</h2>
+      <div class="review-grid">
+        <blockquote><div class="stars">★★★★★</div><p>«Очень уютно, персонал дружелюбный. Обязательно заглянем ещё!»</p><cite>— Гости кинотеатра</cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div><p>«Отлично провели время с друзьями. Всё было замечательно, спасибо!»</p><cite>— Гости кинотеатра</cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div><p>«Прекрасное место для особенного вечера. Рекомендуем!»</p><cite>— Гости кинотеатра</cite></blockquote>
+      </div>
+    </section>
+   <section class="contacts section" id="contacts">
+      <p class="eyebrow">БУДЕМ РАДЫ ВАС ВИДЕТЬ</p><h2>Где мы находимся</h2>
+      <p class="section-lead">У сети несколько адресов. Выберите удобный филиал и уточните наличие свободных залов.</p>
+      <div class="address-grid">
+        <div><strong>Архангельск</strong><p>пр. Троицкий, 17</p></div>
+        <div><strong>Астрахань</strong><p>пл. Вокзальная, 13</p></div>
+        <div><strong>Барнаул</strong><p>ул. Балтийская, 16</p></div>
+        <div><strong>Белгород</strong><p>просп. Богдана Хмельницкого, 137Т</p></div>
+      </div>
+      <a class="button" href="#rooms">Выбрать зал</a>
+    </section>
+  </main>
+  <footer><a class="logo" href="#home">Сова<span>•</span></a><p>Кино, уют и время для своих.</p><small>© <span id="year"></span> Сова. Демонстрационный шаблон сайта.</small></footer>
+  <dialog id="booking-dialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть">×</button></form>
+    <p class="eyebrow">ОСТАВЬ ЗАЯВКУ</p><h2>Бронирование</h2>
+    <form id="booking-form">
+      <label>Ваше имя<input name="name" required placeholder="Как к вам обращаться"></label>
+      <label>Телефон или мессенджер<input name="contact" required placeholder="+7 ..."></label>
+      <label>Пакет<select name="package" id="package-select"><option>Стандартный сеанс</option><option>VIP-свидание «На звёздах»</option><option>VIP сеанс</option></select></label>
+      <label>Желаемая дата и время<input name="date" type="datetime-local" required></label>
+      <label>Комментарий<textarea name="comment" rows="3" placeholder="Город, количество гостей и пожелания"></textarea></label>
+      <button class="button" type="submit">Подготовить заявку</button>
+      <p class="form-hint">Шаблон: подключите отправку формы к своей почте или CRM перед публикацией.</p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>
-</html>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#050505;--panel:#111;--text:#f7f5f2;--muted:#b9b6b4;--red:#f04443;--line:#333}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.site-header{height:76px;padding:0 max(5vw,24px);display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:5;top:0;width:100%;background:linear-gradient(#0009,transparent)}.logo{font-size:27px;font-weight:800;letter-spacing:-1px}.logo span{color:var(--red)}.nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:700}.nav a:hover{color:var(--red)}.nav .nav-book{background:var(--red);padding:11px 18px;border-radius:6px;color:white}.menu-toggle{display:none;background:none;border:0;color:white;font-size:27px}
+.hero{min-height:720px;height:92vh;max-height:900px;position:relative;display:grid;place-items:center;text-align:center;padding:100px 24px 70px;background:linear-gradient(120deg,#17121c,#34251e 50%,#080808);overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.28}.hero:before{width:560px;height:560px;border:1px solid #fff;left:-200px;top:-230px;box-shadow:0 0 0 50px #ffffff08,0 0 0 110px #ffffff08}.hero:after{width:500px;height:500px;right:-170px;bottom:-260px;background:#a13d35}.hero-shade{position:absolute;inset:0;background:radial-gradient(ellipse at center,#0002,#000b)}.hero-content{position:relative;z-index:1;max-width:850px}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:800;color:#e56a67;margin:0 0 18px}.hero h1{font-size:clamp(72px,13vw,132px);line-height:1;margin:0 0 18px;font-weight:800;letter-spacing:-6px}.hero-subtitle{font-size:clamp(19px,3vw,30px);line-height:1.5;color:#eee;max-width:760px;margin:0 auto 34px}.button{display:inline-flex;justify-content:center;align-items:center;border:0;background:var(--red);color:white;font:700 16px Manrope,Arial;padding:16px 30px;border-radius:7px;cursor:pointer;transition:.2s}.button:hover{background:#ff5b58;transform:translateY(-2px)}.scroll-hint{position:absolute;bottom:25px;z-index:2;color:#aaa;font-size:12px;letter-spacing:1px}.scroll-hint span{color:white;margin-left:8px}.section{padding:105px max(6vw,24px);max-width:1320px;margin:auto;text-align:center}.section h2{font-size:clamp(34px,5vw,54px);line-height:1.15;margin:0 0 20px;letter-spacing:-1.5px}.section-lead{max-width:720px;margin:0 auto 55px;color:var(--muted);font-size:17px}.feature-grid,.why-grid,.room-grid,.review-grid{display:grid;gap:24px}.feature-grid{grid-template-columns:repeat(3,1fr);margin-top:60px}.feature{padding:32px 22px;background:linear-gradient(145deg,#141414,#090909);border:1px solid #242424;border-radius:12px}.emoji{font-size:48px;margin-bottom:12px}.feature h3,.why-grid h3{font-size:23px;margin:8px 0}.feature p,.why-grid p{color:#c6c2c0;font-size:15px;margin:0}.why{max-width:none;background:#0b0b0b}.why-grid{max-width:1120px;margin:55px auto 0;grid-template-columns:repeat(3,1fr);row-gap:50px}.why-grid article{padding:10px 20px}.why-grid article>span{font-size:42px}.why-grid h3{font-size:20px}.rooms{max-width:1400px}.room-grid{grid-template-columns:repeat(3,1fr);align-items:stretch;margin-top:55px;text-align:left}.room-card{background:#0d0d0d;border:1px solid #383838;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 15px 40px #0008}.room-card img{width:100%;height:230px;object-fit:cover;display:block}.room-body{padding:25px;display:flex;flex-direction:column;flex:1}.tag{color:#ff8581;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.room-body h3{font-size:25px;line-height:1.25;margin:10px 0}.duration{color:#aaa;font-size:13px}.room-body ul{padding-left:19px;color:#ddd;font-size:14px;line-height:1.55;flex:1}.room-body li{margin:9px 0}.room-body .button{width:100%;margin-top:20px}.small-note{color:#777;font-size:12px;margin-top:25px}.faq{max-width:950px}.faq-list{margin-top:45px;text-align:left}.faq details{border:1px solid #393939;border-radius:8px;margin:14px 0;background:#0b0b0b}.faq summary{list-style:none;padding:22px 25px;color:#f06a67;font-size:17px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:15px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"＋";color:#aaa;font-size:22px}.faq details[open] summary:after{content:"−"}.faq details p{padding:0 25px 22px;color:#c5c1bf;margin:0}.reviews{max-width:1250px}.review-grid{grid-template-columns:repeat(3,1fr);text-align:left;margin-top:45px}.review-grid blockquote{margin:0;padding:27px;background:#101010;border:1px solid #292929;border-radius:10px}.stars{color:#f2b94b;letter-spacing:3px}.review-grid p{font-size:15px;color:#e0ddda}.review-grid cite{font-size:12px;color:#999;font-style:normal}.contacts{max-width:none;background:#0b0b0b}.address-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;max-width:1100px;margin:45px auto}.address-grid>div{border:1px solid #303030;border-radius:8px;padding:24px 15px}.address-grid strong{font-size:17px}.address-grid p{color:#bbb;margin-bottom:0}footer{text-align:center;padding:45px 20px;color:#999}footer p{font-size:13px}footer small{font-size:11px}.dialog-close{display:flex;justify-content:flex-end}.dialog-close button{background:none;border:0;color:#aaa;font-size:28px;cursor:pointer}dialog{background:#111;color:white;border:1px solid #444;border-radius:12px;padding:25px;width:min(92vw,480px);max-height:90vh;overflow:auto}dialog::backdrop{background:#000c}dialog h2{margin:0 0 20px;font-size:30px}#booking-form{display:grid;gap:14px}#booking-form label{display:grid;gap:6px;font-size:13px;color:#ccc}#booking-form input,#booking-form select,#booking-form textarea{width:100%;background:#080808;border:1px solid #444;border-radius:6px;padding:12px;color:white;font:14px Manrope,Arial}#booking-form .button{width:100%}.form-hint{font-size:11px;color:#888;margin:0}
+@media(max-width:850px){.nav{gap:15px;font-size:11px}.room-grid{grid-template-columns:1fr 1fr}.room-card:last-child{grid-column:span 2}.room-card:last-child img{height:270px}.address-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.site-header{height:64px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:#0b0b0b;padding:18px 24px 25px;flex-direction:column;align-items:stretch;font-size:14px;border-bottom:1px solid #333}.nav.open{display:flex}.nav a{padding:8px}.nav .nav-book{text-align:center}.hero{height:88vh;min-height:620px}.hero h1{letter-spacing:-3px}.section{padding:78px 22px}.feature-grid,.why-grid,.room-grid,.review-grid{grid-template-columns:1fr}.room-card:last-child{grid-column:auto}.room-card img,.room-card:last-child img{height:220px}.feature-grid{gap:14px}.why-grid{row-gap:30px}.room-grid{gap:22px}.address-grid{grid-template-columns:1fr 1fr;gap:10px}.address-grid>div{padding:17px 10px}.address-grid strong{font-size:14px}.address-grid p{font-size:13px}.review-grid{gap:14px}.section h2{font-siz
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+menuButton.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+}));
+
+const dialog = document.querySelector('#booking-dialog');
+const packageSelect = document.querySelector('#package-select');
+document.querySelectorAll('.book-trigger').forEach(button => {
+  button.addEventListener('click', () => {
+    packageSelect.value = button.dataset.package;
+    dialog.showModal();
+  });
+});
+document.querySelectorAll('.nav-book, .hero .button').forEach(button => {
+  button.addEventListener('click', event => {
+    // These links scroll to the room options; booking starts from a room card.
+  });
+});
+document.querySelector('#booking-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const subject = encodeURIComponent('Заявка на бронирование — ' + data.get('package'));
+  const body = encodeURIComponent(
+    `Имя: ${data.get('name')}\nКонтакт: ${data.get('contact')}\nПакет: ${data.get('package')}\nДата и время: ${data.get('date')}\nКомментарий: ${data.get('comment')}`
+  );
+  // Replace this address with the real booking email before publishing.
+  window.location.href = `mailto:booking@example.com?subject=${subject}&body=${body}`;
+});
+document.querySelector('#year').textContent = new Date().getFullYear();
